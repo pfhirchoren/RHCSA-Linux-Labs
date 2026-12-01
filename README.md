@@ -18,3 +18,9 @@ Repositorio personal de prácticas y laboratorios realizados durante mi preparac
 ## Contenido
 
 Los laboratorios se organizarán por temas y capítulos, incluyendo objetivos, procedimientos, comandos utilizados y resolución de problemas.
+
+## Progreso
+
+- Capítulos RHCSA estudiados: 3, 5, 7, 8, 9, 11, 12, 13, 14, 17, 18, 19, 20, 21, 22, 23, 24 y 25.
+- Laboratorios integradores: pendientes.
+- Documentación y publicación en GitHub: en preparación.
