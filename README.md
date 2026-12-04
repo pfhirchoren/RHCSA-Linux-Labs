@@ -29,3 +29,6 @@ Los laboratorios se organizarán por temas y capítulos, incluyendo objetivos, p
 
 - Repositorio publicado y sincronizado con GitHub.
 - Prácticas realizadas desde Fedora Workstation 45.
+ ## Próxima etapa
+
+- Laboratorios integradores de RHCSA (pendientes). 
