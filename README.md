@@ -24,3 +24,8 @@ Los laboratorios se organizarán por temas y capítulos, incluyendo objetivos, p
 - Capítulos RHCSA estudiados: 3, 5, 7, 8, 9, 11, 12, 13, 14, 17, 18, 19, 20, 21, 22, 23, 24 y 25.
 - Laboratorios integradores: pendientes.
 - Documentación y publicación en GitHub: en preparación.
+
+## Git y GitHub
+
+- Repositorio publicado y sincronizado con GitHub.
+- Prácticas realizadas desde Fedora Workstation 45.
